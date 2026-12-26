@@ -4,6 +4,8 @@
 
 Grok Bot skills for running a team of AI bots, free for students to use. Each folder is one skill with a `SKILL.md` file. All personal details were removed and replaced with placeholders such as `<YOUR_READY_FOLDER>`; fill in your own. API keys never go inside a skill, only in a Secret. Updated weekly.
 
+**Ready-made crew:** [Digital Assets Agent Crew (9 agents)](./agents/README.md)
+
 The skills are built on [APIhub](https://apihub.tools). Coupon **20MORE** gives 20% extra credits.
 
 **Install:** pick a skill, open its `SKILL.md`, copy the content and ask your Grok Bot to save it as a skill. Then fill in the placeholders with your own details.
@@ -86,6 +88,8 @@ The skills are built on [APIhub](https://apihub.tools). Coupon **20MORE** gives 
 ## עברית
 
 סקילים לניהול צוות בוטים ב-Grok Bot, לשימוש חופשי לתלמידים. כל תיקייה היא סקיל אחד עם קובץ `SKILL.md`. כל הפרטים האישיים הוסרו והוחלפו בממלאי מקום כמו `<YOUR_READY_FOLDER>`, ואותם ממלאים בפרטים שלכם. מפתחות API לא נכתבים בסקיל אף פעם, רק ב-Secret. מתעדכן פעם בשבוע.
+
+**צוות מוכן:** [צוות סוכני הפקת הנכסים הדיגיטליים (9 סוכנים)](./agents/README.md)
 
 הסקילים בנויים על [APIhub](https://apihub.co.il/). קופון **20MORE** נותן 20% קרדיטים נוספים.
 
